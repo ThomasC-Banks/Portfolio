@@ -69,7 +69,7 @@ export const Contact = () => {
         </h2>
 
         <p className="mt-5 text-gray-300 text-lg max-w-[600px] mx-auto text-center">
-          Je recherche une alternance de 12 à 24 mois en développement fullstack
+          Je recherche une alternance de 2 ans en développement fullstack
           ou en robotique / systèmes embarqués, pour ma 2ᵉ année à l&apos;ETNA.
           Une question, une opportunité ? Écrivez-moi.
         </p>

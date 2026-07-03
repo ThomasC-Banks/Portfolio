@@ -4,7 +4,7 @@ import { motion, type Variants } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 
 const PARAGRAPH =
-  "Tout a commencé par une passion : les jeux vidéo. C'est en y jouant que l'envie de comprendre ce qui se cache derrière l'écran m'a poussé à étudier l'informatique. Aujourd'hui à l'ETNA, je me forme entre deux univers : le développement web et mobile fullstack, en TypeScript et React, et la robotique embarquée, où je programme des microcontrôleurs en C et C++. La robotique est devenus un réel centre d'intérêt depuis les récents module éffectué à l'école. Je prévois aussi d'effecteur des petits projets. Je recherche actuellement une alternance de 12/24 pour mettre tout cela en pratique.";
+  "Tout a commencé par une passion : les jeux vidéo. C'est en y jouant que l'envie de comprendre ce qui se cache derrière l'écran m'a poussé à étudier l'informatique. Aujourd'hui à l'ETNA, je me forme entre deux univers : le développement web et mobile fullstack, en TypeScript et React, et la robotique embarquée, où je programme des microcontrôleurs en C et C++. La robotique est devenus un réel centre d'intérêt depuis les récents module éffectué à l'école. Je prévois aussi d'effecteur des petits projets. Je recherche actuellement une alternance de 2 ans pour mettre tout cela en pratique.";
 
 const container: Variants = {
   hidden: {},
