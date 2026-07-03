@@ -16,7 +16,7 @@ const LINES: Line[] = [
   { kind: "out", text: "🤖 C++ · Arduino · ESP32" },
   { kind: "cmd", text: "ls projets/" },
   { kind: "out", text: "trello  etnaflix  doc-api" },
-  { kind: "out", text: "araignee  voiture  radar" },
+  { kind: "out", text: "araignee  voiture" },
   { kind: "cmd", text: 'echo "En recherche d\'alternance"' },
   { kind: "out", text: "En recherche d'alternance · 2 ans" },
 ];
@@ -57,17 +57,17 @@ export const TerminalWindow = () => {
       if (char < current.text.length) {
         char += 1;
         setCharCount(char);
-        timer = setTimeout(tick, current.kind === "cmd" ? 45 : 12);
+        timer = setTimeout(tick, current.kind === "cmd" ? 22 : 6);
       } else {
         line += 1;
         char = 0;
         setLineIndex(line);
         setCharCount(0);
-        timer = setTimeout(tick, current.kind === "cmd" ? 300 : 110);
+        timer = setTimeout(tick, current.kind === "cmd" ? 150 : 55);
       }
     };
 
-    timer = setTimeout(tick, 400);
+    timer = setTimeout(tick, 250);
     return () => clearTimeout(timer);
   }, [inView]);
 

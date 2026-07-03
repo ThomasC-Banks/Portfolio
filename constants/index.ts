@@ -213,29 +213,15 @@ export const SKILL_LEVELS = [
   },
 ] as const;
 
-// Frise chronologique unique (du plus ancien au plus récent)
+// Frise chronologique unique (du plus récent au plus ancien)
 export const PARCOURS = [
   {
     kind: "Formation",
-    title: "Bac STMG SIG",
-    subtitle: "Lycée Olympes de Gouges",
-    period: "2018",
-    detail: "Sciences et technologies du management et de la gestion.",
-  },
-  {
-    kind: "Formation",
-    title: "BTS MCO",
-    subtitle: "Lycée Jules Siegfried",
-    period: "2021",
-    detail: "Management commercial opérationnel.",
-  },
-  {
-    kind: "Expérience",
-    title: "Stockiste",
-    subtitle: "Courir Noisy-le-Grand",
-    period: "2022 - 2024",
+    title: "ETNA",
+    subtitle: "Ivry-sur-Seine en cours",
+    period: "2025 - 2030",
     detail:
-      "Réception et contrôle des livraisons, organisation de la réserve, gestion des flux de stock et réalisation des inventaires mensuels.",
+      "Developpement fullstack & systèmes embarqués. Reconversion vers l'informatique, actuellement en 2ᵉ année.",
   },
   {
     kind: "Expérience",
@@ -246,11 +232,25 @@ export const PARCOURS = [
       "Animation du point de vente, suivi des objectifs et actions terrain, participation aux recrutements et à l'intégration des nouveaux membres de l'équipe.",
   },
   {
-    kind: "Formation",
-    title: "ETNA",
-    subtitle: "Ivry-sur-Seine en cours",
-    period: "2025 - 2030",
+    kind: "Expérience",
+    title: "Stockiste",
+    subtitle: "Courir Noisy-le-Grand",
+    period: "2022 - 2024",
     detail:
-      "Developpement fullstack & systèmes embarqués. Reconversion vers l'informatique, actuellement en 2ᵉ année.",
+      "Réception et contrôle des livraisons, organisation de la réserve, gestion des flux de stock et réalisation des inventaires mensuels.",
+  },
+  {
+    kind: "Formation",
+    title: "BTS MCO",
+    subtitle: "Lycée Jules Siegfried",
+    period: "2021",
+    detail: "Management commercial opérationnel.",
+  },
+  {
+    kind: "Formation",
+    title: "Bac STMG SIG",
+    subtitle: "Lycée Olympes de Gouges",
+    period: "2018",
+    detail: "Sciences et technologies du management et de la gestion.",
   },
 ] as const;
